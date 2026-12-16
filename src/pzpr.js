@@ -39,6 +39,8 @@ exports.files = [
 	"variety-common/FileData",
 	"variety-common/Operation",
 	"variety-common/Piece",
+	"puzzle/BoardChange",
+	"puzzle/SolverOverlay",
 	"common/outro"
 ].map(function(mod) {
 	return "src/" + mod + ".js";
